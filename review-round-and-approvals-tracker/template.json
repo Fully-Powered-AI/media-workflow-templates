@@ -1,0 +1,45 @@
+{
+  "id": "review-round-and-approvals-tracker",
+  "name": "Review round and approvals tracker",
+  "kind": "workflow-template",
+  "version": "0.1.0",
+  "summary": "During a video or film edit, the post-production coordinator keeps one tracker across review rounds: each cut, who must sign off and who has, which notes are open and which are addressed, and what is blocking the next round. It makes no call on the edit, and a person decides what goes.",
+  "directory": "https://fullypowered.ai/workflows/review-round-and-approvals-tracker/",
+  "primary_function": "functions/project-and-delivery",
+  "functions": [
+    "functions/project-and-delivery"
+  ],
+  "industries": [
+    "industries/media-and-entertainment",
+    "industries/marketing-and-advertising"
+  ],
+  "situations": [
+    "situations/established-businesses",
+    "situations/growth-and-scaling"
+  ],
+  "related": [
+    "daily-production-report",
+    "outgoing-work-sign-off-log",
+    "project-status-report"
+  ],
+  "evidence": {
+    "written_by": "FullyPowered AI",
+    "source_and_rights_reviewed": true,
+    "editorially_reviewed": "2026-12-01",
+    "package_format_valid": true,
+    "tested_environments": [],
+    "tried_on_example": [
+      {
+        "product": "Claude",
+        "date": "2026-12-01",
+        "record": "public/trial.md"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "kind": "own",
+      "title": "FullyPowered AI's own account of tracking review rounds during an edit: fixed inputs that stop on a mismatch, a sign-off counted only from the approver's own words on a named version, note statuses taken from the editor's log, and no view given on the edit itself."
+    }
+  ]
+}

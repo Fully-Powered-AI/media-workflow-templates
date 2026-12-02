@@ -1,0 +1,46 @@
+{
+  "id": "post-production-bid-comparison",
+  "name": "Post-production bid comparison",
+  "kind": "workflow-template",
+  "version": "0.1.0",
+  "summary": "The producer sets bids from post vendors (editorial, colour, sound, visual effects, finishing) beside the scope and deliverables list: line by line what each covers, leaves out or assumes, and where totals differ. Every gap or assumption becomes a question for the vendor. The producer decides and sends.",
+  "directory": "https://fullypowered.ai/workflows/post-production-bid-comparison/",
+  "primary_function": "functions/project-and-delivery",
+  "functions": [
+    "functions/project-and-delivery",
+    "functions/procurement-and-suppliers"
+  ],
+  "industries": [
+    "industries/media-and-entertainment",
+    "industries/marketing-and-advertising"
+  ],
+  "situations": [
+    "situations/established-businesses",
+    "situations/growth-and-scaling"
+  ],
+  "related": [
+    "vendor-quote-comparison",
+    "daily-production-report",
+    "scope-change-impact-review"
+  ],
+  "evidence": {
+    "written_by": "FullyPowered AI",
+    "source_and_rights_reviewed": true,
+    "editorially_reviewed": "2026-12-01",
+    "package_format_valid": true,
+    "tested_environments": [],
+    "tried_on_example": [
+      {
+        "product": "Claude",
+        "date": "2026-12-01",
+        "record": "public/trial.md"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "kind": "own",
+      "title": "FullyPowered AI's own account of comparing post-production bids: a fixed scope and deliverables list and bid sheets with stated column headers, every bid line matched to a scope item by its id, line arithmetic and stated totals recomputed, each gap or assumption turned into a question for the vendor, and a producer who decides and sends."
+    }
+  ]
+}

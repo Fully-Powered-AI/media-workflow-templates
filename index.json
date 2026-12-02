@@ -12,6 +12,14 @@
       "directory": "https://fullypowered.ai/workflows/daily-production-report/"
     },
     {
+      "id": "delivery-record-against-deliverables-list",
+      "name": "Delivery record against the deliverables list",
+      "version": "0.1.0",
+      "summary": "At the end of a production, the post-production supervisor gets a delivery record: every item on the deliverables list beside what went out, with the specification required, what was delivered, when and where, and what is still outstanding or does not match.",
+      "path": "delivery-record-against-deliverables-list/",
+      "directory": "https://fullypowered.ai/workflows/delivery-record-against-deliverables-list/"
+    },
+    {
       "id": "newsletter-roundup-draft",
       "name": "Newsletter roundup draft",
       "version": "0.1.0",
@@ -20,12 +28,28 @@
       "directory": "https://fullypowered.ai/workflows/newsletter-roundup-draft/"
     },
     {
+      "id": "post-production-bid-comparison",
+      "name": "Post-production bid comparison",
+      "version": "0.1.0",
+      "summary": "The producer sets bids from post vendors (editorial, colour, sound, visual effects, finishing) beside the scope and deliverables list: line by line what each covers, leaves out or assumes, and where totals differ. Every gap or assumption becomes a question for the vendor. The producer decides and sends.",
+      "path": "post-production-bid-comparison/",
+      "directory": "https://fullypowered.ai/workflows/post-production-bid-comparison/"
+    },
+    {
       "id": "reader-correction-request-brief",
       "name": "Reader correction request brief",
       "version": "0.1.0",
       "summary": "When a reader disputes a fact or reports a missing credit, the editor gets one internal note: the request, the published passage, the evidence supplied and the questions only an editor can answer. A draft acknowledgement waits for the audience lead's approval.",
       "path": "reader-correction-request-brief/",
       "directory": "https://fullypowered.ai/workflows/reader-correction-request-brief/"
+    },
+    {
+      "id": "review-round-and-approvals-tracker",
+      "name": "Review round and approvals tracker",
+      "version": "0.1.0",
+      "summary": "During a video or film edit, the post-production coordinator keeps one tracker across review rounds: each cut, who must sign off and who has, which notes are open and which are addressed, and what is blocking the next round. It makes no call on the edit, and a person decides what goes.",
+      "path": "review-round-and-approvals-tracker/",
+      "directory": "https://fullypowered.ai/workflows/review-round-and-approvals-tracker/"
     },
     {
       "id": "shoot-location-logistics-pack",

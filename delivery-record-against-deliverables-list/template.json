@@ -1,0 +1,45 @@
+{
+  "id": "delivery-record-against-deliverables-list",
+  "name": "Delivery record against the deliverables list",
+  "kind": "workflow-template",
+  "version": "0.1.0",
+  "summary": "At the end of a production, the post-production supervisor gets a delivery record: every item on the deliverables list beside what went out, with the specification required, what was delivered, when and where, and what is still outstanding or does not match.",
+  "directory": "https://fullypowered.ai/workflows/delivery-record-against-deliverables-list/",
+  "primary_function": "functions/project-and-delivery",
+  "functions": [
+    "functions/project-and-delivery"
+  ],
+  "industries": [
+    "industries/media-and-entertainment",
+    "industries/marketing-and-advertising"
+  ],
+  "situations": [
+    "situations/established-businesses",
+    "situations/growth-and-scaling"
+  ],
+  "related": [
+    "deliverable-issue-completeness-check",
+    "project-handover-readiness-check",
+    "daily-production-report"
+  ],
+  "evidence": {
+    "written_by": "FullyPowered AI",
+    "source_and_rights_reviewed": true,
+    "editorially_reviewed": "2026-12-01",
+    "package_format_valid": true,
+    "tested_environments": [],
+    "tried_on_example": [
+      {
+        "product": "Claude",
+        "date": "2026-12-01",
+        "record": "public/trial.md"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "kind": "own",
+      "title": "FullyPowered AI's own account of the work of checking a production's deliveries against its deliverables list."
+    }
+  ]
+}
